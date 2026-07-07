@@ -1,0 +1,28 @@
+div {
+  margin-left: 10px;
+  text-align: center;
+}
+
+h5 {
+  text-transform: uppercase;
+  text-decoration: underline lightcoral;
+}
+
+h1 {
+  font-family: "Courier New", Courier, monospace;
+}
+
+h4 {
+  opacity: 0.5;
+}
+
+p {
+  margin-left: 10px;
+  text-align: center;
+}
+
+#myid {
+  line-height: 50px;
+  text-align: start;
+  margin-left: 0;
+}
